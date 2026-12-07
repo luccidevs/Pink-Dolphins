@@ -14,7 +14,7 @@ body {
     height: 100%;
     font-family:'Princess_Sofia', Roboto;
     background-color: rgb(0, 155, 172);
-    overflow: hidden;
+    overflow: scroll;
 
 }
 
